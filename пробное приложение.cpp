@@ -28,4 +28,5 @@ int main() {
         getline(file, katalog[i]);
     }
     cout << katalog[1];
+    cout << "lol";
 }
